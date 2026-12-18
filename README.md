@@ -3,10 +3,10 @@
 ## Assessments
 This repository contains my assessment for the Applied Statistics module. The assessment uses Python to explore and analyse the Iris dataset, applying statistical methods to investigate distributions, correlations and differences between species.
 
-The analysis is written in the Jupyter Notebook problems.ipynb.
+The analysis is written in the Jupyter Notebook [problems.ipynb](https://github.com/quyenphanlyons/Applied-statistics/blob/main/problems.ipynb).
 
 ## Dataset
-The assessment uses the Iris dataset, containing 150 flower measurements across three species:
+The assessment uses the [Iris dataset](https://raw.githubusercontent.com/mwaskom/seaborn-data/master/iris.csv), containing 150 flower measurements across three species:
 - Setosa
 - Versicolor
 - Virginica
